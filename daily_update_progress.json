@@ -1,11 +1,11 @@
 {
-  "last_update": "20261209",
-  "last_update_time": "2026-12-09T20:02:45.261051",
+  "last_update": "20261210",
+  "last_update_time": "2026-12-10T20:03:00.512319",
   "stocks_updated": 5580,
   "expected_stocks": 5225,
   "integrity_status": "ok",
   "missing_pct": -6.8,
   "exdividend_adjusted": 0,
   "total_stocks": 5589,
-  "elapsed_seconds": 138.1
+  "elapsed_seconds": 137.6
 }
